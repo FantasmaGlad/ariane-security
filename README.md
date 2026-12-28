@@ -24,7 +24,7 @@ No release is signed yet, so no key is published. A key found elsewhere is not o
 
 ## Contributing
 
-Read the [contributing guide](docs/CONTRIBUTING.md) and the [code of conduct](docs/CODE_OF_CONDUCT.md) first.
+Contributions open with version 0.0.1 of Ariane: [contributing guide](docs/CONTRIBUTING.md), [code of conduct](docs/CODE_OF_CONDUCT.md).
 
 ## Related
 
